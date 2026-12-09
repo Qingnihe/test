@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="第 1 页" id="yq9DIz2xfhyK-ZBNwzkA">
-    <mxGraphModel dx="584" dy="303" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="2336" math="1" shadow="0">
+    <mxGraphModel dx="1280" dy="677" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="2336" math="1" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -2009,8 +2009,8 @@
         <mxCell id="nVt-XVqOrCHx7hGjthJj-530" parent="nVt-XVqOrCHx7hGjthJj-528" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fillColor=#FCFAFD;strokeColor=#6C8EBF;" value="&lt;font&gt;&lt;span style=&quot;font-size: 20px;&quot;&gt;Price Advantage&lt;/span&gt;&lt;br&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;(mean,std)&lt;/font&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="61.5" width="210" x="20" y="40" as="geometry" />
         </mxCell>
-        <mxCell id="nVt-XVqOrCHx7hGjthJj-531" parent="nVt-XVqOrCHx7hGjthJj-528" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fillColor=#FCFAFD;strokeColor=#6C8EBF;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;VWPI&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;Volume-Weighted Participation Intensity&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="80" width="210" x="20" y="220" as="geometry" />
+        <mxCell id="nVt-XVqOrCHx7hGjthJj-531" parent="nVt-XVqOrCHx7hGjthJj-528" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;fillColor=#FCFAFD;strokeColor=#6C8EBF;" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;MPE&lt;/span&gt;&lt;br&gt;&lt;div&gt;&lt;span style=&quot;font-size: 17px;&quot;&gt;Market Participation Entropy&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72.5" width="210" x="20" y="220" as="geometry" />
         </mxCell>
         <mxCell id="nVt-XVqOrCHx7hGjthJj-532" parent="nVt-XVqOrCHx7hGjthJj-528" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;fontSize=20;fontColor=default;labelBackgroundColor=default;" value="(c) Performance Evaluation" vertex="1">
           <mxGeometry height="30" width="225" x="14.25" y="358.5" as="geometry" />
